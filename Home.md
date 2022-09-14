@@ -3,7 +3,7 @@ Welcome to the your-tribe-for-life-squad-page wiki!
 
 * [🔁 Development Life Cycle](https://github.com/SCNMC/your-tribe-for-life-squad-page/wiki/DLC)
 * [📋 Code conventies](https://github.com/SCNMC/your-tribe-for-life-squad-page/wiki/Code-conventies)
-* [🎨 Designs](https://github.com/SCNMC/proof-of-concept/wiki/Designs)
+* [🎨 Designs](https://github.com/SCNMC/your-tribe-for-life-squad-page/wiki/Designs)
 
 
 🧍🏻Vind je weg door deze repo:
