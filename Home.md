@@ -3,7 +3,7 @@ Welcome to the your-tribe-for-life-squad-page wiki!
 
 * [🔁 Development Life Cycle](https://github.com/SCNMC/your-tribe-for-life-squad-page/wiki/DLC)
 * [📋 Feedback]()
-* [🎨 Gedragscriteria](https://github.com/SCNMC/your-tribe-for-life-squad-page/wiki/Designs)
+* [🎨 Gedragscriteria](https://github.com/SCNMC/your-tribe-for-life-squad-page/wiki/Gedragscriteria)
 
 
 🧍🏻Vind je weg door deze repo:
