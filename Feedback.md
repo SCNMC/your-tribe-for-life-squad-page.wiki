@@ -8,4 +8,7 @@ Deze feedback was op het design van de detailpage. Ik heb deze feedback op de de
 
 Ik ben later tijdens het bouwen van de about us pagina die dezelfde kleuren gebruikt erachter gekomen dat dit wel mogelijk is en dit het design net wat levendiger maakt dan alleen de grijze kleuren. Ik heb daarom ervoor gekozen dit wel toe te passen op de about us pagina en in de toekomst ook op de detail page.
 
+Hieronder de subtiele kleuren die ik heb toegepast:
+
+<img width="700" alt="Schermafbeelding 2022-09-22 om 23 53 55" src="https://user-images.githubusercontent.com/90189750/191858246-aa24e91b-123a-44f7-8350-f152e17178ab.png">
 
