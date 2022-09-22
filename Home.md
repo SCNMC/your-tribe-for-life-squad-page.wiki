@@ -2,7 +2,7 @@ Welcome to the your-tribe-for-life-squad-page wiki!
 
 
 * [🔁 Development Life Cycle](https://github.com/SCNMC/your-tribe-for-life-squad-page/wiki/DLC)
-* [📋 Feedback]()
+* [📋 Feedback](https://github.com/SCNMC/your-tribe-for-life-squad-page/wiki/Feedback)
 * [🎨 Gedragscriteria](https://github.com/SCNMC/your-tribe-for-life-squad-page/wiki/Gedragscriteria)
 
 
