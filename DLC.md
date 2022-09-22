@@ -10,6 +10,14 @@ In de analysefase hebben wij samen als groepje besproken wat er gedaan moest wor
 Doormiddel van een projectboard aan te maken hebben wij een overzicht over de taken die gedaan moeten worden, al in progress zijn en degene die al af zijn. Door er een label aan te plakken met de persoon aan wie de taak behoort weten wij waarover het gaat en door wie dit gemaakt word.
 
 ## ✏️ Ontwerpen
+
+### Mijn Data model:
+<img width="650" alt="Schermafbeelding 2022-09-22 om 23 43 07" src="https://user-images.githubusercontent.com/90189750/191859683-aec4f683-e86a-4697-801a-ab63c3da8aca.jpg">
+
+
+
+### Digitale ontwerpen
+
 <img width="650" alt="Schermafbeelding 2022-09-22 om 23 43 07" src="https://user-images.githubusercontent.com/90189750/191856703-6b81f1d0-6a81-4738-9c13-616ccd85fee4.png">
 
 
