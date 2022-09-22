@@ -5,3 +5,4 @@
 - C: Betrekt gesprekspartners, luistert, vat samen, verifieert en vraagt door tot een boodschap helder is.
 - C: Documenteert op professionele wijze en bespreekt voortgang binnen het team.
 - P: Schetst om gedachten en processen te verkennen, abstracte begrippen over te brengen en de oplossingsrichting inzichtelijk te maken.
+  https://github.com/SCNMC/your-tribe-for-life-squad-page/wiki/DLC#%EF%B8%8F-ontwerpen
