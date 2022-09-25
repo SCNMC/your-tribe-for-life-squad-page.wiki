@@ -61,3 +61,5 @@ Om het visitekaartje live te zetten heb ik gebruik gemaakt van Vercel.
 
 
 ## ✅ Testen  
+
+De pagina werkte naar behoren. 
